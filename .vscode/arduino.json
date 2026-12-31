@@ -1,6 +1,5 @@
 {
-    "configuration": "usb=serial,speed=600,opt=o2std,keys=en-us",
+    "port": "COM7",
     "board": "teensy:avr:teensy40",
-    "sketch": "Flight_Controller\\Flight_Controller.ino",
-    "port": "COM7"
+    "sketch": "Flight_Controller\\Flight_Controller.ino"
 }

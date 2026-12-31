@@ -1,12 +1,10 @@
 void setup(){
     Serial.begin(9600);
-    while (!Serial){}
-    Serial2.begin(9600);
-    while (!Serial2){}
+    Serial1.begin(9600);
+    while (!Serial1);
 }
 
 void loop(){
-    if (Serial2.available()>0){
-        Serial.print(Serial2.read());
-    }
+    Serial.println(Serial1.readString());
+    delay(250);
 }
